@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap 陰影效果練習</title>
+    
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    
+    <style>
+        body {
+            background-color: #f5f5f5; /* 讓底色稍深，陰影才明顯 */
+            padding-top: 30px;
+        }
+
+        /* 針對 Container 加上白色背景與整體大陰影 */
+        .main-container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            /* x偏移 y偏移 模糊距離 陰影顏色 */
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+            margin-bottom: 50px;
+        }
+
+        /* 針對 Jumbotron 加上細微陰影與圓角 */
+        .jumbotron {
+            padding: 30px !important;
+            border-radius: 10px !important;
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.3), 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        /* 讓 Alert 也有稍微的層次感 */
+        .alert {
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="main-container">
+            
+            <div class="jumbotron">
+                <h1>My First Bootstrap Page</h1>
+            </div>
+
+            <div class="form-group">
+                <label for="usr">Input:</label>
+                <input type="text" class="form-control" id="usr">
+            </div>
+
+            <br>
+
+            <div class="alert alert-success">
+                Successful alert
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <button type="button" class="btn btn-default">Button</button>
+                <span class="badge" style="background-color: #777;">badge</span>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+</body>
+</html>
